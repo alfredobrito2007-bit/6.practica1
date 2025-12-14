@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+        }
+
+        nav {
+            background-color: brown;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .titulos {
+            text-decoration: none;
+            color: white;
+        }
+
+        .item-menu {
+            color: white;
+            text-decoration: none;
+        }
+
+
+        a:hover {
+            color: yellow;
+        }
+
+        header {
+            background-image: url(https://www.ub.edu/blokdebid/sites/default/files/images/Image%20by%20Lorenzo%20Cafaro%20from%20Pixabay.jpg);
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-size: cover;
+        }
+
+        .titulo {
+            text-align: center;
+            text-shadow: 3px 3px 3px black;
+        }
+
+        .titulo h1 {
+            color: yellow;
+            font-size: 55px;
+            margin: 0;
+        }
+
+        .titulo h2 {
+            color: white;
+            margin: 0;
+        }
+
+        .servicios {
+            padding: 30px;
+        }
+
+
+        
+        .servicios h2 {
+            text-align: center;
+            color: brown;
+            margin-bottom: 30px;
+
+        }
+
+        .servicios-contenido {
+            display: flex;
+            gap: 60px;
+        }
+       
+
+       .servicios p {
+        font-size: 15px;
+       }
+        
+       #titulo-obras  {
+            text-align: center;
+            color: brown;
+            font-size: 1.45em;
+            padding: 10px;
+        }
+
+    #obra {
+        background-color: antiquewhite;
+    }
+        
+    #contenedor-obras {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        padding: 10px ;
+    }
+
+    #obras-contenido {
+        width: 30%;
+        text-align: center;
+    }
+
+    #obras-contenido img {
+        width: 100%;
+    }
+    
+    .footer {
+  background-color: grey;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.footer-1 {
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid white;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-around;
+  padding: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+  
+    <nav>
+        <a class="item-menu" href="#">Inicio</a>
+        <a class="titulos" href="#">Servicios</a>
+        <a class="titulos" href="#">Obras</a>
+        <a class="item-menu" href="#">Contacto</a>
+    </nav>
+    <header class="titulo-agora">
+        <div class="titulo">
+        <h1>Ágora</h1>
+        <h2>Estudio de arquitectura</h2>
+        </div>
+    </header>
+
+    <section class="servicios">
+        <h2>Servicios</h2>
+    <div class="servicios-contenido">
+        <div class="columna">
+            <article class="servicio">
+            <h3>1.Diseño de interiores</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam amet officiis aspernatur quo deleniti quidem distinctio itaque voluptatum! Ullam ipsa itaque doloribus hic deleniti exercitationem maxime sunt optio nihil culpa?</p>
+            </article>
+
+            <article class="servicio">
+            <h3>2.Reformas</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut quos, inventore recusandae quis dolorem ipsa! Ad quod error pariatur corporis possimus facere reiciendis, rerum, quisquam dolor asperiores saepe quo assumenda?</p>
+            </article>
+        </div>
+            
+
+    <div class="columna">
+        <article class="servicio">
+            <h3>3.Demoliciones</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet dolores quae excepturi facilis. Rerum nemo corrupti tempore quaerat magni numquam tenetur obcaecati cumque rem ratione. Ut harum esse unde voluptas!</p>
+        </article>
+    </div>
+<div>
+    </section>
+
+    <section id="obra">
+        <h2 id="titulo-obras">Obras</h2>
+        <div id="contenedor-obras">
+            <div id="obras-contenido">
+            <p>Sevilla</p>
+            <img src="istockphoto-1406077905-612x612.jpg" alt="">
+            </div>
+            <div id="obras-contenido">
+            <p>Albacete</p>
+            <img src="istockphoto-1406077905-612x612.jpg" alt="">
+            </div>
+            <div id="obras-contenido">
+            <p>Alcázar de San Juan</p>
+            <img src="istockphoto-1406077905-612x612.jpg" alt="">
+            </div>
+            <div id="obras-contenido">
+            <p>Malaga</p>
+            <img src="istockphoto-1406077905-612x612.jpg" alt="">
+            </div>
+            <div id="obras-contenido">
+            <p>Madrid</p>
+            <img src="istockphoto-1406077905-612x612.jpg" alt="">
+            </div>
+            <div id="obras-contenido">
+            <p>Barcelona</p>
+            <img src="istockphoto-1406077905-612x612.jpg" alt="">
+            </div>
+        
+    </section>
+
+    <footer class="footer">
+  <div class="footer-1">
+    Contacte con nosotros. Trabajamos los 365 días del año
+  </div>
+
+  <div class="footer-bottom">
+    <div>
+      <h4>Enlaces</h4>
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">Instagram</a>
+    </div>
+
+    <div>
+      <h4>Estamos en</h4>
+      <p>Avda. del institutos s/n<br>13700 Alcázar de San Juan</p>
+    </div>
+
+    <div>
+      <h4>Email</h4>
+      <a style="color: white;"  href="mailto:info@agora.com">info@agora.com</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
